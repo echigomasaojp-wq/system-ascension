@@ -1,0 +1,1257 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#020617">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="ASCENSION">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<link rel="manifest" href="data:application/octet-stream;base64,ewogICJuYW1lIjogIlNZU1RFTTogQVNDRU5TSU9OIiwKICAic2hvcnRfbmFtZSI6ICJBU0NFTlNJT04iLAogICJkZXNjcmlwdGlvbiI6ICLnj77lrp/jga7ooYzli5Xjgafjg6zjg5njg6vjgqLjg4Pjg5fjgZnjgovkurrnlJ/ogrLmiJDjgrfjgrnjg4bjg6AiLAogICJsYW5nIjogImphIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjMDIwNjE3IiwKICAidGhlbWVfY29sb3IiOiAiIzAyMDYxNyIsCiAgImljb25zIjogWwogICAgeyAic3JjIjogImljb24tMTkyLnBuZyIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IiB9LAogICAgeyAic3JjIjogImljb24tNTEyLnBuZyIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55IiB9LAogICAgeyAic3JjIjogImFwcGxlLXRvdWNoLWljb24ucG5nIiwgInNpemVzIjogIjE4MHgxODAiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkiIH0KICBdCn0K">
+<title>SYSTEM: ASCENSION</title>
+<style>
+:root{
+  --bg:#01040d; --bg2:#04101f; --panel:rgba(8,30,54,.72); --panel2:rgba(10,42,72,.55);
+  --line:rgba(56,189,248,.45); --line-dim:rgba(56,189,248,.18);
+  --cyan:#38bdf8; --cyan-bright:#a5e3ff; --blue:#2563eb; --text:#e6f4ff; --muted:#8fb3cc;
+  --gold:#fbbf24; --green:#34d399; --red:#fb7185; --violet:#a78bfa;
+  --radius:14px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:
+  radial-gradient(900px 500px at 85% -10%,rgba(37,99,235,.28),transparent 60%),
+  radial-gradient(700px 500px at -10% 30%,rgba(14,116,233,.16),transparent 60%),
+  linear-gradient(180deg,var(--bg2),var(--bg) 320px);
+  background-attachment:fixed;color:var(--text);
+  font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",system-ui,-apple-system,sans-serif;
+  padding-bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
+  background:repeating-linear-gradient(0deg,transparent 0 3px,rgba(56,189,248,.022) 3px 4px);}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+input,select,textarea{background:rgba(2,12,26,.85);border:1px solid var(--line-dim);border-radius:10px;
+  padding:11px 12px;min-height:44px;font-size:16px;width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--cyan);outline-offset:1px}
+label{font-size:12px;color:var(--muted);display:block;margin:0 0 5px;letter-spacing:.04em}
+.wrap{max-width:760px;margin:0 auto;padding:18px 14px 8px;position:relative;z-index:1}
+@media(min-width:900px){.wrap{max-width:980px;padding:28px 24px 8px}}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-variant-numeric:tabular-nums}
+.sys-head{text-align:center;padding:10px 0 16px}
+.sys-head .sys-tag{display:inline-block;border:1px solid var(--line);color:var(--cyan-bright);
+  padding:4px 14px;font-size:11px;letter-spacing:.42em;text-indent:.42em;border-radius:3px;
+  background:rgba(8,47,73,.5);box-shadow:0 0 18px rgba(56,189,248,.25)}
+.sys-head h1{margin:12px 0 2px;font-size:clamp(26px,7vw,40px);letter-spacing:.14em;font-weight:800;
+  text-shadow:0 0 24px rgba(56,189,248,.65)}
+.sys-head h1 span{color:var(--cyan)}
+.sys-head p{margin:2px 0 0;color:var(--muted);font-size:12.5px;letter-spacing:.08em}
+.panel{position:relative;background:linear-gradient(160deg,var(--panel2),var(--panel));
+  border:1px solid var(--line);border-radius:var(--radius);padding:16px;margin:0 0 14px;
+  box-shadow:0 0 0 1px rgba(2,12,26,.6),0 10px 34px rgba(0,0,0,.45),inset 0 0 34px rgba(14,116,233,.07);
+  backdrop-filter:blur(8px)}
+.panel::before,.panel::after{content:"";position:absolute;width:16px;height:16px;pointer-events:none}
+.panel::before{top:-1px;left:-1px;border-top:2px solid var(--cyan-bright);border-left:2px solid var(--cyan-bright);border-top-left-radius:var(--radius)}
+.panel::after{bottom:-1px;right:-1px;border-bottom:2px solid var(--cyan-bright);border-right:2px solid var(--cyan-bright);border-bottom-right-radius:var(--radius)}
+.panel h2{margin:0 0 12px;font-size:14px;letter-spacing:.22em;color:var(--cyan-bright);font-weight:700;
+  display:flex;align-items:center;gap:9px}
+.panel h2::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
+.panel h2 .en{font-size:10px;color:var(--muted);letter-spacing:.3em}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:640px){.grid2{grid-template-columns:1fr}}
+.player-top{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.rank-badge{width:92px;height:92px;flex:none;display:grid;place-items:center;position:relative;
+  clip-path:polygon(50% 0,93% 25%,93% 75%,50% 100%,7% 75%,7% 25%);
+  background:linear-gradient(160deg,rgba(37,99,235,.85),rgba(8,47,73,.95));
+  box-shadow:0 0 30px rgba(56,189,248,.5)}
+.rank-badge .r{font-size:40px;font-weight:900;line-height:1;text-shadow:0 0 16px rgba(165,227,255,.9)}
+.rank-badge .rl{font-size:9px;letter-spacing:.34em;text-indent:.34em;color:var(--cyan-bright)}
+.player-meta{flex:1;min-width:200px}
+.player-name{font-size:26px;font-weight:800;letter-spacing:.12em}
+.player-sub{color:var(--muted);font-size:12.5px;margin-top:2px;line-height:1.7}
+.lv-line{display:flex;align-items:baseline;gap:10px;margin-top:8px;flex-wrap:wrap}
+.lv-line .lv{font-size:30px;font-weight:900;color:var(--cyan-bright);text-shadow:0 0 18px rgba(56,189,248,.7)}
+.bar{height:12px;border:1px solid var(--line);border-radius:7px;background:rgba(2,12,26,.8);overflow:hidden;position:relative}
+.bar>i{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--blue),var(--cyan),var(--cyan-bright));
+  box-shadow:0 0 14px rgba(56,189,248,.8);transition:width .7s cubic-bezier(.2,.9,.25,1)}
+.bar.gold>i{background:linear-gradient(90deg,#b45309,var(--gold),#fde68a);box-shadow:0 0 14px rgba(251,191,36,.7)}
+.bar.green>i{background:linear-gradient(90deg,#047857,var(--green),#a7f3d0);box-shadow:0 0 14px rgba(52,211,153,.7)}
+.bar-label{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted);margin-top:5px}
+.stat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:480px){.stat-grid{grid-template-columns:repeat(2,1fr)}}
+.stat{border:1px solid var(--line-dim);border-radius:11px;padding:11px 12px;background:rgba(2,12,26,.55)}
+.stat .code{font-size:11px;letter-spacing:.3em;color:var(--cyan)}
+.stat .val{font-size:26px;font-weight:800;line-height:1.15}
+.stat .jp{font-size:11px;color:var(--muted)}
+.stat .bar{height:6px;margin-top:7px}
+.stat .gain{font-size:10.5px;color:var(--green);margin-top:4px}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+@media(max-width:640px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{border:1px solid var(--line-dim);border-radius:11px;padding:12px;background:rgba(2,12,26,.55)}
+.kpi .k{font-size:11px;color:var(--muted);letter-spacing:.08em}
+.kpi .v{font-size:20px;font-weight:800;margin-top:3px;word-break:break-all}
+.kpi .s{font-size:11px;color:var(--muted);margin-top:2px;line-height:1.55}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:10px 16px;
+  border-radius:11px;border:1px solid var(--line);background:rgba(8,47,73,.55);color:var(--text);
+  font-weight:700;font-size:14px;letter-spacing:.03em;transition:box-shadow .2s,background .2s}
+.btn:active{transform:translateY(1px)}
+.btn.primary{background:linear-gradient(160deg,#0284c7,#1d4ed8);border-color:var(--cyan);
+  box-shadow:0 0 20px rgba(56,189,248,.45)}
+.btn.gold{background:linear-gradient(160deg,#b45309,#92400e);border-color:var(--gold)}
+.btn.danger{border-color:rgba(251,113,133,.6);color:#fecdd3;background:rgba(80,7,36,.4)}
+.btn.ghost{background:transparent;border-color:var(--line-dim);color:var(--muted)}
+.btn.small{min-height:38px;padding:7px 12px;font-size:12.5px;border-radius:9px}
+.btn.block{width:100%}
+.btn-row{display:flex;gap:9px;flex-wrap:wrap}
+.btn-row .btn{flex:1}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+@media(max-width:640px){.quick{grid-template-columns:repeat(2,1fr)}}
+.quick button{min-height:58px;border-radius:12px;border:1px solid var(--line-dim);
+  background:rgba(2,12,26,.6);font-weight:700;font-size:13.5px;padding:9px 6px;line-height:1.45}
+.quick button small{display:block;color:var(--cyan);font-size:11px;font-weight:600}
+.quick button:active{border-color:var(--cyan);box-shadow:0 0 16px rgba(56,189,248,.4)}
+.row-item{display:flex;gap:11px;align-items:center;padding:11px 2px;border-bottom:1px solid var(--line-dim)}
+.row-item:last-child{border-bottom:none}
+.row-item .grow{flex:1;min-width:0}
+.row-item .t{font-weight:700;font-size:14.5px}
+.row-item .d{color:var(--muted);font-size:12px;margin-top:2px;line-height:1.6;word-break:break-word}
+.exp-chip{flex:none;color:var(--cyan-bright);border:1px solid var(--line);border-radius:999px;
+  padding:3px 10px;font-size:11.5px;font-weight:800;background:rgba(8,47,73,.6)}
+.exp-chip.gold{color:#fde68a;border-color:rgba(251,191,36,.6);background:rgba(69,26,3,.5)}
+.tag{display:inline-block;font-size:10.5px;letter-spacing:.14em;padding:2px 8px;border-radius:4px;
+  border:1px solid var(--line-dim);color:var(--muted);vertical-align:2px;margin-right:6px}
+.tag.main{color:#fde68a;border-color:rgba(251,191,36,.55)}
+.tag.boss{color:#fecdd3;border-color:rgba(251,113,133,.6)}
+.tag.daily{color:var(--cyan-bright);border-color:var(--line)}
+.tag.weekly{color:#a7f3d0;border-color:rgba(52,211,153,.5)}
+.tag.monthly{color:#ddd6fe;border-color:rgba(167,139,250,.55)}
+.tag.hidden{color:#cbd5e1}
+.tag.emergency{color:#fed7aa;border-color:rgba(251,146,60,.6)}
+.check{flex:none;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);
+  background:rgba(2,12,26,.7);color:transparent;font-size:18px;font-weight:900;display:grid;place-items:center;padding:0}
+.check.done{background:linear-gradient(160deg,#0284c7,#1d4ed8);color:#fff;box-shadow:0 0 16px rgba(56,189,248,.65)}
+.done-text{text-decoration:line-through;color:var(--muted)}
+.empty{color:var(--muted);font-size:13px;line-height:1.8;padding:8px 2px}
+.seg{display:flex;gap:6px;background:rgba(2,12,26,.7);border:1px solid var(--line-dim);border-radius:12px;padding:5px}
+.seg button{flex:1;min-height:40px;border:none;border-radius:8px;background:transparent;color:var(--muted);font-weight:700;font-size:13px;padding:8px 4px}
+.seg button.on{background:linear-gradient(160deg,#0284c7,#1d4ed8);color:#fff;box-shadow:0 0 14px rgba(56,189,248,.45)}
+nav.tabs{position:fixed;left:0;right:0;bottom:0;z-index:40;
+  background:rgba(2,10,24,.92);backdrop-filter:blur(14px);border-top:1px solid var(--line);
+  padding:6px 6px calc(6px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+nav.tabs .inner{max-width:760px;margin:0 auto;display:grid;grid-template-columns:repeat(6,1fr);gap:2px}
+nav.tabs button{background:none;border:none;color:var(--muted);min-height:52px;border-radius:10px;
+  font-size:11px;font-weight:700;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:5px 2px}
+nav.tabs button svg{width:21px;height:21px}
+nav.tabs button.on{color:var(--cyan-bright);background:rgba(8,47,73,.65);box-shadow:inset 0 0 0 1px var(--line-dim),0 0 16px rgba(56,189,248,.25)}
+.modal-back{position:fixed;inset:0;z-index:60;background:rgba(1,4,13,.78);backdrop-filter:blur(4px);
+  display:flex;align-items:flex-end;justify-content:center}
+@media(min-width:700px){.modal-back{align-items:center;padding:20px}}
+.modal{width:100%;max-width:560px;max-height:92dvh;overflow:auto;background:linear-gradient(170deg,#0a2a4a,#04101f);
+  border:1px solid var(--cyan);border-radius:18px 18px 0 0;padding:20px 18px calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  box-shadow:0 0 44px rgba(56,189,248,.4);animation:rise .28s cubic-bezier(.2,.9,.3,1)}
+@media(min-width:700px){.modal{border-radius:18px}}
+@keyframes rise{from{transform:translateY(34px);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin:0 0 4px;font-size:18px;letter-spacing:.06em}
+.modal .sub{color:var(--muted);font-size:12.5px;margin:0 0 16px;line-height:1.7}
+.field{margin-bottom:13px}
+.field-row{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+@media(max-width:480px){.field-row{grid-template-columns:1fr 1fr}}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(104px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+  z-index:80;max-width:min(92vw,480px);background:rgba(4,24,46,.96);border:1px solid var(--cyan);
+  border-radius:12px;padding:13px 18px;font-weight:700;font-size:14px;text-align:center;
+  box-shadow:0 0 30px rgba(56,189,248,.55);animation:rise .3s}
+.overlay{position:fixed;inset:0;z-index:90;display:grid;place-items:center;background:rgba(1,4,13,.86);padding:22px}
+.overlay .card{text-align:center;border:1px solid var(--cyan);border-radius:18px;padding:38px 30px;max-width:440px;width:100%;
+  background:linear-gradient(170deg,rgba(10,42,72,.95),rgba(4,16,31,.97));
+  box-shadow:0 0 70px rgba(56,189,248,.75);animation:burst .55s cubic-bezier(.16,1.2,.3,1)}
+@keyframes burst{0%{transform:scale(.82);opacity:0}60%{transform:scale(1.04)}100%{transform:scale(1);opacity:1}}
+.overlay .big{font-size:clamp(30px,9vw,46px);font-weight:900;letter-spacing:.1em;color:var(--cyan-bright);
+  text-shadow:0 0 34px rgba(56,189,248,.95)}
+.overlay .big.gold{color:#fde68a;text-shadow:0 0 34px rgba(251,191,36,.95)}
+.overlay p{color:var(--muted);line-height:1.9;font-size:14px}
+.ring{width:120px;height:120px;margin:0 auto 16px;border-radius:50%;display:grid;place-items:center;
+  border:2px solid var(--cyan);box-shadow:0 0 40px rgba(56,189,248,.8),inset 0 0 34px rgba(56,189,248,.45);
+  font-size:44px;font-weight:900;color:var(--cyan-bright);animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 26px rgba(56,189,248,.55),inset 0 0 24px rgba(56,189,248,.35)}
+  50%{box-shadow:0 0 58px rgba(56,189,248,.95),inset 0 0 44px rgba(56,189,248,.6)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.chart{width:100%;height:auto;display:block}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:11.5px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.rank-road{display:grid;grid-template-columns:repeat(4,1fr);gap:9px}
+@media(max-width:560px){.rank-road{grid-template-columns:repeat(2,1fr)}}
+.rank-cell{border:1px solid var(--line-dim);border-radius:11px;padding:11px;background:rgba(2,12,26,.5)}
+.rank-cell.now{border-color:var(--cyan);box-shadow:0 0 18px rgba(56,189,248,.4)}
+.rank-cell .rr{font-size:22px;font-weight:900;color:var(--cyan-bright)}
+.rank-cell .rc{font-size:11.5px;color:var(--muted);line-height:1.65;margin-top:3px}
+.title-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:560px){.title-grid{grid-template-columns:1fr}}
+.title-cell{border:1px solid var(--line-dim);border-radius:11px;padding:12px;background:rgba(2,12,26,.5)}
+.title-cell.unlocked{border-color:rgba(251,191,36,.65);box-shadow:0 0 16px rgba(251,191,36,.22)}
+.title-cell.locked{opacity:.55}
+.title-cell .tt{font-weight:800;font-size:15px}
+.title-cell .tc{font-size:11.5px;color:var(--muted);line-height:1.65;margin-top:3px}
+.steps{counter-reset:step;margin:0;padding:0;list-style:none}
+.steps li{counter-increment:step;position:relative;padding:0 0 16px 46px;line-height:1.75;font-size:14px}
+.steps li::before{content:counter(step);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;
+  border:1.5px solid var(--cyan);color:var(--cyan-bright);display:grid;place-items:center;font-weight:900;
+  box-shadow:0 0 14px rgba(56,189,248,.4)}
+.note{font-size:12px;color:var(--muted);line-height:1.8}
+.warn{border:1px solid rgba(251,191,36,.5);background:rgba(69,26,3,.35);border-radius:11px;padding:12px 14px;
+  font-size:13px;line-height:1.8;margin-bottom:13px}
+.good{border:1px solid rgba(52,211,153,.5);background:rgba(6,40,30,.4);border-radius:11px;padding:12px 14px;
+  font-size:13px;line-height:1.8;margin-bottom:13px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{padding:9px 6px;border-bottom:1px solid var(--line-dim);text-align:left;vertical-align:top}
+th{color:var(--muted);font-size:11.5px;letter-spacing:.06em}
+td.num,th.num{text-align:right}
+.hidden-input{display:none}
+footer{color:var(--muted);font-size:11px;text-align:center;padding:16px 10px 4px;line-height:1.8}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<nav class="tabs" aria-label="メインメニュー"><div class="inner" id="tabs"></div></nav>
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+<div id="overlay-root"></div>
+<script>
+"use strict";
+/* ============ SYSTEM: ASCENSION — Phase 1 MVP ============ */
+var LS_KEY="system-ascension-v1";
+function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,8);}
+function todayStr(d){d=d||new Date();var p=function(n){return String(n).padStart(2,"0");};
+  return d.getFullYear()+"-"+p(d.getMonth()+1)+"-"+p(d.getDate());}
+function parseDate(s){var a=s.split("-");return new Date(+a[0],+a[1]-1,+a[2]);}
+function addDays(s,n){var d=parseDate(s);d.setDate(d.getDate()+n);return todayStr(d);}
+function monthKey(s){return s.slice(0,7);}
+function weekStart(s){var d=parseDate(s);var dow=(d.getDay()+6)%7;d.setDate(d.getDate()-dow);return todayStr(d);}
+function fmtYen(n){return "¥"+Math.round(n).toLocaleString("ja-JP");}
+function fmtNum(n){return Math.round(n).toLocaleString("ja-JP");}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){
+  return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function jpDate(s){var d=parseDate(s);var w="日月火水木金土"[d.getDay()];
+  return (d.getMonth()+1)+"/"+d.getDate()+"（"+w+"）";}
+
+var RECORD_TYPES={
+  mamita:{label:"MAMITA勤務",unit:"時間",stat:"FIN"},
+  oriental:{label:"オリエンタルラウンジ勤務",unit:"時間",stat:"FIN"},
+  workout:{label:"筋トレ",unit:"回",stat:"STR"},
+  business:{label:"個人事業",unit:"時間",stat:"CHA"},
+  language:{label:"語学学習",unit:"分",stat:"INT"},
+  sns:{label:"SNS投稿",unit:"回",stat:"CHA"},
+  saving:{label:"貯金入金",unit:"円",stat:"FIN"},
+  sleep:{label:"睡眠",unit:"時間",stat:"VIT"},
+  weekly:{label:"週間目標達成",unit:"回",stat:"DIS"}
+};
+var FIN_KINDS={
+  income:{label:"給与・入金（実際）"},
+  business_income:{label:"個人事業収入"},
+  expense_fixed:{label:"固定費"},
+  expense_var:{label:"変動費"},
+  withdraw:{label:"貯金の取り崩し"},
+  debt_add:{label:"滞納・借入の追加"},
+  repay:{label:"返済"}
+};
+var QUEST_TYPES={main:"メイン",daily:"デイリー",weekly:"ウィークリー",monthly:"マンスリー",
+  hidden:"隠し",emergency:"緊急",boss:"ボス"};
+
+function defaultState(){
+  return {
+    version:1,
+    player:{name:"MASAO",age:23,initialSavings:0,rent:45000,goalSavings:500000,
+      monthlyGoal:70000,monthlyMin:50000,monthlyIdeal:100000,moveGoal:"2027年夏",
+      livingCost:120000,finalGoalDone:false},
+    settings:{
+      exp:{mamita:10,oriental:12,workout:40,business:50,language:20,sns:30,saving:5,sleep:30,weekly:200},
+      wages:{mamita:1300,orientalBase:1300,orientalPeak:1600},
+      ranks:{D:100000,C:300000,B:500000,A:100000,S:300000}
+    },
+    records:[], finance:[], completions:{}, dayTypes:{}, lastRank:"E", guideSeen:false,
+    quests:[
+      {id:"q-main-1",type:"main",title:"一人暮らし資金50万円を貯める",desc:"引っ越し目標：2027年夏。毎月7万円の貯金を積み上げる。",reward:1000,custom:false},
+      {id:"q-main-2",type:"main",title:"個人事業で最初の売上を作る",desc:"AI・制作事業／アパレルのどちらかで初収益を記録する。",reward:800,custom:false},
+      {id:"q-boss-1",type:"boss",title:"ボス：BIG3合計500kg",desc:"スクワット・ベンチプレス・デッドリフトの合計500kgに到達する。",reward:2000,custom:false},
+      {id:"q-boss-2",type:"boss",title:"ボス：楽天ファッションウィーク出演",desc:"2027年のランウェイを歩く。撮影・応募・発信を積み重ねる。",reward:3000,custom:false},
+      {id:"q-emg-1",type:"emergency",title:"支出の見直し",desc:"今月の固定費・変動費を記録し、削れる支出を1つ決める。",reward:120,custom:false},
+      {id:"q-hidden-1",type:"hidden",title:"初めての貯金入金",desc:"貯金を1回記録すると姿を現す。",reward:150,custom:false,hiddenUntil:"firstSaving"},
+      {id:"q-hidden-2",type:"hidden",title:"7日連続の記録",desc:"7日連続で何かしら記録すると姿を現す。",reward:300,custom:false,hiddenUntil:"streak7"}
+    ],
+    goals:[
+      {id:uid(),title:"一人暮らし",progress:0,deadline:"2027-08-31",action:"毎月7万円貯金・物件リサーチ",reward:"Bランク昇格",titleReward:"独立者"},
+      {id:uid(),title:"BIG3合計500kg",progress:0,deadline:"",action:"週4〜5回の筋トレ・記録",reward:"STR大幅上昇",titleReward:"鉄の意志"},
+      {id:uid(),title:"楽天ファッションウィーク出演",progress:0,deadline:"2027-12-31",action:"撮影・応募・SNS発信",reward:"CHA大幅上昇",titleReward:"ランウェイの歩行者"},
+      {id:uid(),title:"アパレルブランドの販売開始",progress:0,deadline:"",action:"デザイン・サンプル・販売導線",reward:"創造者称号",titleReward:"創造者"},
+      {id:uid(),title:"AI・制作事業による収益化",progress:0,deadline:"",action:"個人事業の時間を週に確保",reward:"Aランクへの道",titleReward:"創造者"},
+      {id:uid(),title:"信用の再建",progress:0,deadline:"",action:"滞納・返済を記録して完済へ",reward:"DIS上昇",titleReward:"約束を守る者"},
+      {id:uid(),title:"経済的自立",progress:0,deadline:"",action:"生活防衛資金6か月分＋事業収入",reward:"SSランク昇格",titleReward:"自由を掴む者"}
+    ]
+  };
+}
+var S;
+try{
+  var raw=localStorage.getItem(LS_KEY);
+  S=raw?JSON.parse(raw):defaultState();
+  if(!S||!S.player||!S.settings) S=defaultState();
+}catch(e){ S=defaultState(); }
+function save(){ try{localStorage.setItem(LS_KEY,JSON.stringify(S));}catch(e){} }
+save();
+
+/* ============ 計算 ============ */
+function recordExp(r){
+  var e=S.settings.exp, a=+r.amount||0;
+  switch(r.type){
+    case "mamita": return a*e.mamita;
+    case "oriental": return ((+r.baseHours||0)+(+r.peakHours||0))*e.oriental;
+    case "workout": return a*e.workout;
+    case "business": return a*e.business;
+    case "language": return (a/30)*e.language;
+    case "sns": return a*e.sns;
+    case "saving": return (a/1000)*e.saving;
+    case "sleep": return a>=7?e.sleep:0;
+    case "weekly": return a*e.weekly;
+  }
+  return 0;
+}
+function questExpTotal(){var t=0;for(var k in S.completions)t+=+S.completions[k].exp||0;return t;}
+function totalExp(){
+  var t=questExpTotal();
+  S.records.forEach(function(r){t+=recordExp(r);});
+  return Math.floor(t);
+}
+function expForLevel(lv){return 100+(lv-1)*60;} /* lv→lv+1 に必要 */
+function levelInfo(){
+  var exp=totalExp(),lv=1,acc=0;
+  while(exp-acc>=expForLevel(lv)){acc+=expForLevel(lv);lv++;}
+  var cur=exp-acc,need=expForLevel(lv);
+  return {level:lv,cur:cur,need:need,total:exp,pct:Math.min(100,cur/need*100)};
+}
+function savingsTotal(){
+  var t=+S.player.initialSavings||0;
+  S.records.forEach(function(r){if(r.type==="saving")t+=+r.amount||0;});
+  S.finance.forEach(function(f){if(f.kind==="withdraw")t-=+f.amount||0;});
+  return t;
+}
+function debtTotal(){
+  var t=0;
+  S.finance.forEach(function(f){
+    if(f.kind==="debt_add")t+=+f.amount||0;
+    if(f.kind==="repay")t-=+f.amount||0;
+  });
+  return Math.max(0,t);
+}
+function businessIncomeByMonth(){
+  var m={};
+  S.finance.forEach(function(f){if(f.kind==="business_income"){
+    var k=monthKey(f.date);m[k]=(m[k]||0)+(+f.amount||0);}});
+  return m;
+}
+function monthsAtLeast(map,threshold){
+  var keys=Object.keys(map).sort(),best=0,run=0,prev=null;
+  keys.forEach(function(k){
+    if(map[k]>=threshold){
+      if(prev){var a=prev.split("-"),b=k.split("-");
+        var diff=(+b[0]-+a[0])*12+(+b[1]-+a[1]);
+        run=(diff===1)?run+1:1;
+      }else run=1;
+      best=Math.max(best,run);prev=k;
+    }else{run=0;prev=null;}
+  });
+  return best;
+}
+function currentRank(){
+  var sav=savingsTotal(),rk=S.settings.ranks,biz=businessIncomeByMonth();
+  if(S.player.finalGoalDone)return "SSS";
+  if(sav>=(+S.player.livingCost||120000)*6 && monthsAtLeast(biz,rk.A)>=3)return "SS";
+  if(monthsAtLeast(biz,rk.S)>=3)return "S";
+  if(monthsAtLeast(biz,rk.A)>=3)return "A";
+  if(sav>=rk.B)return "B";
+  if(sav>=rk.C)return "C";
+  if(sav>=rk.D)return "D";
+  return "E";
+}
+var RANK_ORDER=["E","D","C","B","A","S","SS","SSS"];
+function stats(){
+  var p={STR:0,INT:0,FIN:0,CHA:0,DIS:0,VIT:0};
+  var days={};
+  S.records.forEach(function(r){
+    days[r.date]=1;var a=+r.amount||0;
+    if(r.type==="workout"){p.STR+=a*0.5;p.VIT+=a*0.2;}
+    if(r.type==="language"){p.INT+=(a/30)*0.4;}
+    if(r.type==="business"){p.CHA+=a*0.25;p.INT+=a*0.15;}
+    if(r.type==="sns"){p.CHA+=a*0.4;}
+    if(r.type==="saving"){p.FIN+=(a/10000)*0.8;}
+    if(r.type==="mamita"||r.type==="oriental"){
+      var h=r.type==="mamita"?a:((+r.baseHours||0)+(+r.peakHours||0));
+      p.FIN+=h*0.06;p.DIS+=h*0.03;}
+    if(r.type==="sleep"&&a>=7){p.VIT+=0.5;p.DIS+=0.2;}
+    if(r.type==="weekly"){p.DIS+=1;}
+  });
+  p.DIS+=Object.keys(days).length*0.15;
+  var out={};
+  for(var k in p)out[k]={value:10+Math.floor(p[k]),gain:p[k],frac:p[k]-Math.floor(p[k])};
+  return out;
+}
+function streak(){
+  var days={};S.records.forEach(function(r){days[r.date]=1;});
+  var cur=todayStr();if(!days[cur])cur=addDays(cur,-1);
+  var n=0;while(days[cur]){n++;cur=addDays(cur,-1);}
+  return n;
+}
+function recordDays(){var d={};S.records.forEach(function(r){d[r.date]=1;});return Object.keys(d).length;}
+function sumRecords(filter){var t=0;S.records.forEach(function(r){if(filter(r))t+=+r.amount||0;});return t;}
+function workPay(r){
+  var w=S.settings.wages;
+  if(r.type==="mamita")return (+r.amount||0)*w.mamita;
+  if(r.type==="oriental")return (+r.baseHours||0)*w.orientalBase+(+r.peakHours||0)*w.orientalPeak;
+  return 0;
+}
+function monthSummary(mk){
+  var o={mamitaH:0,orientalH:0,orientalBaseH:0,orientalPeakH:0,expectedPay:0,mamitaPay:0,orientalPay:0,
+    workout:0,businessH:0,languageMin:0,sns:0,saving:0,sleepSum:0,sleepN:0,exp:0,
+    actualIncome:0,actualGross:0,businessIncome:0,fixed:0,variable:0,withdraw:0,repay:0};
+  S.records.forEach(function(r){
+    if(monthKey(r.date)!==mk)return;
+    o.exp+=recordExp(r);var a=+r.amount||0;
+    if(r.type==="mamita"){o.mamitaH+=a;o.mamitaPay+=workPay(r);}
+    if(r.type==="oriental"){o.orientalBaseH+=+r.baseHours||0;o.orientalPeakH+=+r.peakHours||0;
+      o.orientalH+=(+r.baseHours||0)+(+r.peakHours||0);o.orientalPay+=workPay(r);}
+    if(r.type==="workout")o.workout+=a;
+    if(r.type==="business")o.businessH+=a;
+    if(r.type==="language")o.languageMin+=a;
+    if(r.type==="sns")o.sns+=a;
+    if(r.type==="saving")o.saving+=a;
+    if(r.type==="sleep"){o.sleepSum+=a;o.sleepN++;}
+  });
+  o.expectedPay=o.mamitaPay+o.orientalPay;
+  S.finance.forEach(function(f){
+    if(monthKey(f.date)!==mk)return;var a=+f.amount||0;
+    if(f.kind==="income"){o.actualIncome+=a;o.actualGross+=+f.gross||a;}
+    if(f.kind==="business_income")o.businessIncome+=a;
+    if(f.kind==="expense_fixed")o.fixed+=a;
+    if(f.kind==="expense_var")o.variable+=a;
+    if(f.kind==="withdraw")o.withdraw+=a;
+    if(f.kind==="repay")o.repay+=a;
+  });
+  return o;
+}
+function projectedDate(){
+  var remain=(+S.player.goalSavings||0)-savingsTotal();
+  if(remain<=0)return "達成済み";
+  var per=+S.player.monthlyGoal||70000;
+  var months=Math.ceil(remain/per);
+  var d=new Date();d.setMonth(d.getMonth()+months);
+  return d.getFullYear()+"年"+(d.getMonth()+1)+"月頃（あと約"+months+"か月）";
+}
+function titles(){
+  var sav=savingsTotal();
+  var hasM=S.records.some(function(r){return r.type==="mamita";});
+  var hasO=S.records.some(function(r){return r.type==="oriental";});
+  var workouts=sumRecords(function(r){return r.type==="workout";});
+  var bizH=sumRecords(function(r){return r.type==="business";});
+  var bizInc=0;S.finance.forEach(function(f){if(f.kind==="business_income")bizInc+=+f.amount||0;});
+  var rank=currentRank();
+  return [
+    {name:"初めての覚醒",cond:"最初の行動を記録する",unlocked:S.records.length>0},
+    {name:"二重職業者",cond:"MAMITAとオリエンタルラウンジ両方の勤務を記録する",unlocked:hasM&&hasO},
+    {name:"鉄の意志",cond:"筋トレを累計10回記録する（現在 "+workouts+"回）",unlocked:workouts>=10},
+    {name:"30日間の継続者",cond:"記録した日が累計30日に達する（現在 "+recordDays()+"日）",unlocked:recordDays()>=30},
+    {name:"資産形成者",cond:"貯金10万円に到達する（現在 "+fmtYen(sav)+"）",unlocked:sav>=100000},
+    {name:"独立者",cond:"貯金50万円に到達する（現在 "+fmtYen(sav)+"）",unlocked:sav>=500000},
+    {name:"創造者",cond:"個人事業を累計10時間、または事業収入を記録する（現在 "+bizH+"時間）",unlocked:bizH>=10||bizInc>0},
+    {name:"自由を掴む者",cond:"SSランク以上に到達する（現在 "+rank+"ランク）",unlocked:RANK_ORDER.indexOf(rank)>=6}
+  ];
+}
+
+/* ============ クエスト生成 ============ */
+function dayTypeOf(date){return S.dayTypes[date]||"normal";}
+function dailyQuests(date){
+  var t=dayTypeOf(date);
+  var base={
+    work:[
+      {id:"dq-work-record",title:"勤務を記録する",desc:"今日の勤務時間（MAMITA／オリエンタルラウンジ）を記録する。",reward:30},
+      {id:"dq-work-sleep",title:"睡眠7時間以上を確保する",desc:"回復も成長の一部。寝る前の準備を整える。",reward:30},
+      {id:"dq-work-study",title:"語学30分 or SNS投稿1回",desc:"勤務の前後で小さく積み上げる。",reward:25},
+      {id:"dq-work-money",title:"今日の支出を1件記録する",desc:"お金の流れを見える化する。",reward:20}
+    ],
+    normal:[
+      {id:"dq-norm-workout",title:"筋トレ1回",desc:"身体を鍛えてSTRを上げる。",reward:40},
+      {id:"dq-norm-biz",title:"個人事業1時間",desc:"事業の時間を確保して未来の収入を作る。",reward:50},
+      {id:"dq-norm-lang",title:"語学学習30分",desc:"INTを上げる小さな一歩。",reward:20},
+      {id:"dq-norm-sns",title:"SNS投稿1回",desc:"発信してCHAを上げる。",reward:30}
+    ],
+    rest:[
+      {id:"dq-rest-sleep",title:"睡眠7時間以上",desc:"休養日の最重要クエスト。しっかり眠る。",reward:30},
+      {id:"dq-rest-meal",title:"栄養のある食事を摂る",desc:"タンパク質を意識して回復を促す。",reward:20},
+      {id:"dq-rest-recover",title:"回復行動（散歩・ストレッチ）",desc:"無理な運動ではなく、身体を整える。",reward:20},
+      {id:"dq-rest-prep",title:"明日の準備をする",desc:"持ち物・予定を確認して明日に備える。",reward:15}
+    ]
+  };
+  return base[t].map(function(q){return {id:q.id,type:"daily",title:q.title,desc:q.desc,reward:q.reward,period:date};});
+}
+function weeklyQuests(){
+  var ws=weekStart(todayStr()),we=addDays(ws,6);
+  function cnt(type){var t=0;S.records.forEach(function(r){
+    if(r.type===type&&r.date>=ws&&r.date<=we)t+=+r.amount||0;});return t;}
+  var langMin=cnt("language"),bizH=cnt("business");
+  return [
+    {id:"wq-workout",type:"weekly",title:"今週 筋トレ3回",desc:"進捗 "+cnt("workout")+" / 3回",reward:150,period:ws,progress:Math.min(100,cnt("workout")/3*100),achieved:cnt("workout")>=3},
+    {id:"wq-lang",type:"weekly",title:"今週 語学90分",desc:"進捗 "+langMin+" / 90分",reward:120,period:ws,progress:Math.min(100,langMin/90*100),achieved:langMin>=90},
+    {id:"wq-sns",type:"weekly",title:"今週 SNS投稿3回",desc:"進捗 "+cnt("sns")+" / 3回",reward:120,period:ws,progress:Math.min(100,cnt("sns")/3*100),achieved:cnt("sns")>=3},
+    {id:"wq-biz",type:"weekly",title:"今週 個人事業3時間",desc:"進捗 "+bizH+" / 3時間",reward:200,period:ws,progress:Math.min(100,bizH/3*100),achieved:bizH>=3}
+  ];
+}
+function monthlyQuests(){
+  var mk=monthKey(todayStr()),ms=monthSummary(mk);
+  var goal=+S.player.monthlyGoal||70000;
+  return [
+    {id:"mq-saving",type:"monthly",title:"今月の貯金目標 "+fmtYen(goal),desc:"進捗 "+fmtYen(ms.saving)+" / "+fmtYen(goal),reward:500,period:mk,progress:Math.min(100,ms.saving/goal*100),achieved:ms.saving>=goal},
+    {id:"mq-record",type:"monthly",title:"今月 20日以上記録する",desc:"記録は継続の証。",reward:300,period:mk,
+      progress:Math.min(100,(function(){var d={};S.records.forEach(function(r){if(monthKey(r.date)===mk)d[r.date]=1;});return Object.keys(d).length;})()/20*100),
+      achieved:(function(){var d={};S.records.forEach(function(r){if(monthKey(r.date)===mk)d[r.date]=1;});return Object.keys(d).length>=20;})()}
+  ];
+}
+function hiddenRevealed(q){
+  if(q.hiddenUntil==="firstSaving")return S.records.some(function(r){return r.type==="saving";});
+  if(q.hiddenUntil==="streak7")return streak()>=7;
+  return true;
+}
+function completionKey(q){return q.id+"@"+(q.period||"once");}
+function isDone(q){return !!S.completions[completionKey(q)];}
+
+/* ============ UI共通 ============ */
+var tab="home";
+var TABS=[
+  {id:"home",label:"ホーム",icon:'<path d="M4 11l8-7 8 7v9h-6v-6H10v6H4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>'},
+  {id:"quest",label:"クエスト",icon:'<path d="M6 3v18M6 4h11l-3 4 3 4H6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>'},
+  {id:"record",label:"記録",icon:'<path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>'},
+  {id:"asset",label:"資産",icon:'<circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v10M15 9.2c-.7-1-4.8-1.1-4.8.8 0 2.6 5.6 1.2 5.6 3.6 0 2-4.3 1.9-5.3.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>'},
+  {id:"analysis",label:"分析",icon:'<path d="M5 20V10M12 20V4M19 20v-8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>'},
+  {id:"settings",label:"設定",icon:'<circle cx="12" cy="12" r="3.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>'}
+];
+function renderTabs(){
+  document.getElementById("tabs").innerHTML=TABS.map(function(t){
+    return '<button class="'+(tab===t.id?"on":"")+'" onclick="goTab(\''+t.id+'\')" aria-label="'+t.label+'">'+
+      '<svg viewBox="0 0 24 24" aria-hidden="true">'+t.icon+'</svg>'+t.label+'</button>';
+  }).join("");
+}
+function goTab(id){tab=id;render();window.scrollTo(0,0);}
+function toast(msg){
+  var root=document.getElementById("toast-root");
+  root.innerHTML='<div class="toast" role="status">'+esc(msg)+'</div>';
+  setTimeout(function(){root.innerHTML="";},3400);
+}
+function showOverlay(html){
+  document.getElementById("overlay-root").innerHTML=
+    '<div class="overlay" role="dialog" aria-modal="true"><div class="card">'+html+
+    '<button class="btn primary block" style="margin-top:18px" onclick="closeOverlay()">受け取る</button></div></div>';
+}
+function closeOverlay(){document.getElementById("overlay-root").innerHTML="";}
+function checkLevelUp(before){
+  var after=levelInfo(),rank=currentRank();
+  if(after.level>before.level){
+    showOverlay('<div class="ring">'+after.level+'</div><div class="big">LEVEL UP!</div>'+
+      '<p>レベル '+before.level+' → <b style="color:var(--cyan-bright)">'+after.level+'</b> に到達した。<br>現実の行動が、確かに力になっている。</p>');
+  }else if(RANK_ORDER.indexOf(rank)>RANK_ORDER.indexOf(S.lastRank)){
+    showOverlay('<div class="ring" style="border-color:var(--gold);color:#fde68a">'+rank+'</div>'+
+      '<div class="big gold">RANK UP!</div><p>'+S.lastRank+'ランク → <b style="color:#fde68a">'+rank+'ランク</b> へ昇格した。</p>');
+  }
+  S.lastRank=rank;save();
+}
+function openModal(html){
+  document.getElementById("modal-root").innerHTML=
+    '<div class="modal-back" onclick="if(event.target===this)closeModal()"><div class="modal" role="dialog" aria-modal="true">'+html+'</div></div>';
+}
+function closeModal(){document.getElementById("modal-root").innerHTML="";}
+function isStandalone(){
+  return (window.navigator&&window.navigator.standalone)||
+    (window.matchMedia&&window.matchMedia("(display-mode: standalone)").matches);
+}
+function bar(pct,cls){return '<div class="bar '+(cls||"")+'"><i style="width:'+Math.max(0,Math.min(100,pct))+'%"></i></div>';}
+function questRow(q,opts){
+  opts=opts||{};
+  var done=isDone(q);
+  var hidden=q.type==="hidden"&&!hiddenRevealed(q)&&!done;
+  var title=hidden?"？？？":q.title;
+  var desc=hidden?"条件を満たすと姿を現す隠しクエスト。":q.desc;
+  var canToggle=!hidden&&(!opts.requireAchieved||q.achieved||done);
+  var html='<div class="row-item">';
+  html+='<button class="check '+(done?"done":"")+'" '+(canToggle?'onclick="toggleQuest(\''+q.id+'\',\''+(q.period||"")+'\')"':'disabled style="opacity:.35"')+
+    ' aria-label="'+esc(title)+'を'+(done?"未完了に戻す":"完了する")+'">✓</button>';
+  html+='<div class="grow"><div class="t '+(done?"done-text":"")+'"><span class="tag '+q.type+'">'+QUEST_TYPES[q.type]+'</span>'+esc(title)+'</div>';
+  if(desc)html+='<div class="d">'+esc(desc)+'</div>';
+  if(typeof q.progress==="number")html+='<div style="margin-top:7px">'+bar(q.progress,q.achieved?"green":"")+'</div>';
+  html+='</div><span class="exp-chip '+(q.type==="boss"||q.type==="main"?"gold":"")+'">+'+q.reward+' EXP</span>';
+  if(q.custom)html+='<button class="btn ghost small" onclick="deleteQuest(\''+q.id+'\')" aria-label="クエストを削除">削除</button>';
+  html+='</div>';
+  return html;
+}
+function findQuest(id,period){
+  var all=dailyQuests(todayStr()).concat(weeklyQuests(),monthlyQuests(),S.quests);
+  for(var i=0;i<all.length;i++)if(all[i].id===id&&((all[i].period||"")===(period||"")))return all[i];
+  for(var j=0;j<all.length;j++)if(all[j].id===id)return all[j];
+  return null;
+}
+function toggleQuest(id,period){
+  var q=findQuest(id,period);if(!q)return;
+  var before=levelInfo(),key=completionKey(q);
+  if(S.completions[key]){delete S.completions[key];save();render();toast("クエストを未完了に戻した");}
+  else{
+    S.completions[key]={date:todayStr(),exp:q.reward,title:q.title};
+    save();render();
+    toast("クエスト完了："+q.title+"（+"+q.reward+" EXP）");
+    checkLevelUp(before);
+  }
+}
+function deleteQuest(id){
+  S.quests=S.quests.filter(function(q){return q.id!==id;});
+  save();render();toast("クエストを削除した");
+}
+function recordLabel(r){
+  var t=RECORD_TYPES[r.type]?RECORD_TYPES[r.type].label:r.type;
+  if(r.type==="oriental")return t+"（基本"+(+r.baseHours||0)+"h＋ピーク"+(+r.peakHours||0)+"h）";
+  if(r.type==="saving")return t+" "+fmtYen(r.amount);
+  if(r.type==="sleep")return t+" "+r.amount+"時間"+((+r.amount>=7)?"（達成）":"");
+  return t+" "+r.amount+(RECORD_TYPES[r.type]?RECORD_TYPES[r.type].unit:"");
+}
+function recordRow(r){
+  var pay=(r.type==="mamita"||r.type==="oriental")?' ／ 見込み '+fmtYen(workPay(r)):"";
+  return '<div class="row-item"><div class="grow"><div class="t">'+esc(recordLabel(r))+'</div>'+
+    '<div class="d">'+jpDate(r.date)+pay+(r.note?" ／ "+esc(r.note):"")+'</div></div>'+
+    '<span class="exp-chip">+'+fmtNum(recordExp(r))+' EXP</span>'+
+    '<button class="btn ghost small" onclick="openRecordForm(\''+r.type+'\',\''+r.id+'\')">編集</button></div>';
+}
+
+/* ============ ホーム ============ */
+function viewHome(){
+  var li=levelInfo(),rank=currentRank(),st=stats(),sav=savingsTotal();
+  var goal=+S.player.goalSavings||500000,mk=monthKey(todayStr()),ms=monthSummary(mk);
+  var dq=dailyQuests(todayStr()),dqDone=dq.filter(isDone).length;
+  var statNames={STR:"筋力",INT:"知力・学習",FIN:"財力・資産形成",CHA:"魅力・モデル",DIS:"規律・継続力",VIT:"健康・回復力"};
+  var html="";
+  html+='<header class="sys-head"><span class="sys-tag">SYSTEM</span>'+
+    '<h1>ASCEN<span>SION</span></h1><p>現実の行動が、そのまま経験値になる。</p></header>';
+  if(isStandalone()){
+    html+='<div class="good">ホーム画面アプリとして起動中。今日も一歩、積み上げよう。</div>';
+  }else if(!S.guideSeen){
+    html+='<section class="panel"><h2>ホーム画面に追加 <span class="en">INSTALL</span></h2>'+
+      '<p class="note" style="margin:0 0 12px">iPhoneのホーム画面に置くと、アプリのように一瞬で開ける。Safariでこのページを開いて、共有ボタンから「ホーム画面に追加」を選ぶだけ。</p>'+
+      '<div class="btn-row"><button class="btn primary" onclick="openInstallGuide()">追加の手順を見る</button>'+
+      '<button class="btn ghost" onclick="dismissGuide()">あとで</button></div></section>';
+  }
+  /* プレイヤー */
+  html+='<section class="panel"><h2>プレイヤーステータス <span class="en">STATUS</span></h2>';
+  html+='<div class="player-top"><div class="rank-badge"><div><div class="r">'+rank+'</div><div class="rl">RANK</div></div></div>';
+  html+='<div class="player-meta"><div class="player-name">'+esc(S.player.name)+'</div>'+
+    '<div class="player-sub">'+S.player.age+'歳 ／ シェアハウス（家賃 '+fmtYen(S.player.rent)+'）<br>引っ越し目標：'+esc(S.player.moveGoal)+'</div>';
+  html+='<div class="lv-line"><span class="lv mono">Lv.'+li.level+'</span>'+
+    '<span class="mono" style="color:var(--muted);font-size:13px">EXP '+fmtNum(li.cur)+' / '+fmtNum(li.need)+'</span>'+
+    '<span class="exp-chip gold">連続記録 '+streak()+'日</span></div>';
+  html+=bar(li.pct);
+  html+='<div class="bar-label"><span>次のレベルまで あと '+fmtNum(li.need-li.cur)+' EXP</span><span>累計 '+fmtNum(li.total)+' EXP</span></div>';
+  html+='</div></div>';
+  html+='<div class="stat-grid" style="margin-top:16px">';
+  ["STR","INT","FIN","CHA","DIS","VIT"].forEach(function(k){
+    html+='<div class="stat"><div class="code">'+k+'</div><div class="val mono">'+st[k].value+'</div>'+
+      '<div class="jp">'+statNames[k]+'</div>'+bar(st[k].frac*100)+
+      '<div class="gain">行動による成長 +'+st[k].gain.toFixed(1)+'</div></div>';
+  });
+  html+='</div></section>';
+  /* クイック記録 */
+  html+='<section class="panel"><h2>行動を記録 <span class="en">ACTION</span></h2><div class="quick">';
+  var e=S.settings.exp;
+  [["mamita","MAMITA勤務","1時間 +"+e.mamita+" EXP"],["oriental","オリエンタル","1時間 +"+e.oriental+" EXP"],
+   ["workout","筋トレ","1回 +"+e.workout+" EXP"],["business","個人事業","1時間 +"+e.business+" EXP"],
+   ["language","語学学習","30分 +"+e.language+" EXP"],["sns","SNS投稿","1回 +"+e.sns+" EXP"],
+   ["saving","貯金入金","1,000円 +"+e.saving+" EXP"],["sleep","睡眠","7時間以上 +"+e.sleep+" EXP"]
+  ].forEach(function(q){
+    html+='<button onclick="openRecordForm(\''+q[0]+'\')">'+q[1]+'<small>'+q[2]+'</small></button>';
+  });
+  html+='</div></section>';
+  /* デイリー */
+  html+='<section class="panel"><h2>今日のデイリークエスト <span class="en">DAILY '+dqDone+'/'+dq.length+'</span></h2>';
+  html+='<div class="seg" role="group" aria-label="今日のタイプ" style="margin-bottom:10px">';
+  [["work","勤務日"],["normal","通常日"],["rest","休養日"]].forEach(function(t){
+    html+='<button class="'+(dayTypeOf(todayStr())===t[0]?"on":"")+'" onclick="setDayType(\''+t[0]+'\')">'+t[1]+'</button>';
+  });
+  html+='</div>';
+  html+=dq.map(function(q){return questRow(q);}).join("");
+  if(dqDone<dq.length){
+    html+='<p class="note" style="margin:12px 0 0">未達成でもペナルティはない。今日できなかった分は、明日いちばん小さい一歩から始めればいい。睡眠と休養は削らないこと。</p>';
+  }else{
+    html+='<p class="note" style="margin:12px 0 0;color:var(--green)">本日のデイリークエスト、全て完了。見事だ。</p>';
+  }
+  html+='</section>';
+  /* 資産サマリー */
+  html+='<section class="panel"><h2>引っ越し資金 <span class="en">ASSETS</span></h2>';
+  html+='<div class="kpis">'+
+    '<div class="kpi"><div class="k">現在の貯金</div><div class="v mono">'+fmtYen(sav)+'</div><div class="s">目標 '+fmtYen(goal)+' の '+Math.min(100,Math.round(sav/goal*100))+'%</div></div>'+
+    '<div class="kpi"><div class="k">残り</div><div class="v mono">'+fmtYen(Math.max(0,goal-sav))+'</div><div class="s">達成予定 '+projectedDate()+'</div></div>'+
+    '<div class="kpi"><div class="k">今月の貯金</div><div class="v mono">'+fmtYen(ms.saving)+'</div><div class="s">目標 '+fmtYen(S.player.monthlyGoal)+'（最低 '+fmtYen(S.player.monthlyMin)+'）</div></div>'+
+    '<div class="kpi"><div class="k">今月の給与見込み</div><div class="v mono">'+fmtYen(ms.expectedPay)+'</div><div class="s">勤務記録から自動計算</div></div></div>';
+  html+='<div style="margin-top:13px">'+bar(sav/goal*100,"gold")+
+    '<div class="bar-label"><span>'+fmtYen(sav)+'</span><span>'+fmtYen(goal)+'</span></div></div>';
+  html+='<button class="btn block" style="margin-top:13px" onclick="goTab(\'asset\')">資産管理を開く</button></section>';
+  /* 長期目標 */
+  html+='<section class="panel"><h2>長期目標 <span class="en">MAIN GOALS</span></h2>';
+  html+=S.goals.map(function(g){
+    return '<div class="row-item"><div class="grow"><div class="t">'+esc(g.title)+'</div>'+
+      '<div class="d">'+(g.action?esc(g.action):"")+(g.deadline?" ／ 期限 "+g.deadline:"")+
+      (g.titleReward?" ／ 称号「"+esc(g.titleReward)+"」":"")+'</div>'+
+      '<div style="margin-top:7px">'+bar(g.progress)+'</div></div>'+
+      '<span class="mono" style="font-weight:800;color:var(--cyan-bright)">'+g.progress+'%</span>'+
+      '<button class="btn ghost small" onclick="openGoalForm(\''+g.id+'\')">編集</button></div>';
+  }).join("");
+  html+='<button class="btn block" style="margin-top:12px" onclick="openGoalForm()">＋ 目標を追加</button></section>';
+  /* 最近の記録 */
+  var recent=S.records.slice().sort(function(a,b){return b.date<a.date?-1:1;}).slice(0,5);
+  html+='<section class="panel"><h2>最近の記録 <span class="en">LOG</span></h2>';
+  html+=recent.length?recent.map(recordRow).join(""):'<p class="empty">まだ記録がない。上の「行動を記録」から、最初の一歩を刻もう。記録した瞬間に「初めての覚醒」が解除される。</p>';
+  html+='</section>';
+  html+='<footer>SYSTEM: ASCENSION — Phase 1 MVP<br>データはこの端末の中だけに保存される。</footer>';
+  return html;
+}
+function setDayType(t){S.dayTypes[todayStr()]=t;save();render();}
+function dismissGuide(){S.guideSeen=true;save();render();}
+function openInstallGuide(){
+  openModal('<h3>iPhoneのホーム画面に追加</h3><p class="sub">追加すると、ホーム画面のアイコンからアプリのように全画面で開けるようになる。</p>'+
+  '<ol class="steps">'+
+  '<li><b>Safari</b>でこのページを開く（Museアプリの中ではなく、Safariで開くのがポイント）。</li>'+
+  '<li>画面下の<b>共有ボタン</b>（四角から矢印が出ているアイコン）をタップ。</li>'+
+  '<li>メニューを下にスクロールして<b>「ホーム画面に追加」</b>をタップ。</li>'+
+  '<li>名前が「ASCENSION」になっているのを確認して、右上の<b>「追加」</b>をタップ。</li>'+
+  '</ol>'+
+  '<div class="warn">データは開いたブラウザ（Safari）の中に保存される。ホーム画面から開く場合はSafari側のデータが使われるので、記録はホーム画面のアイコンから開いて付けていくのがおすすめ。機種変更やデータ消去に備えて、設定画面からJSONバックアップも取っておこう。</div>'+
+  '<button class="btn primary block" onclick="closeModal();dismissGuide()">わかった</button>');
+}
+
+/* ============ クエスト画面 ============ */
+function viewQuest(){
+  var html='<header class="sys-head"><span class="sys-tag">QUEST</span><h1>クエスト</h1><p>現実のミッションを、ひとつずつ攻略する。</p></header>';
+  var dq=dailyQuests(todayStr());
+  html+='<section class="panel"><h2>デイリークエスト <span class="en">DAILY</span></h2>';
+  html+='<div class="seg" role="group" aria-label="今日のタイプ" style="margin-bottom:10px">';
+  [["work","勤務日"],["normal","通常日"],["rest","休養日"]].forEach(function(t){
+    html+='<button class="'+(dayTypeOf(todayStr())===t[0]?"on":"")+'" onclick="setDayType(\''+t[0]+'\')">'+t[1]+'</button>';
+  });
+  html+='</div>'+dq.map(function(q){return questRow(q);}).join("");
+  html+='<p class="note" style="margin:12px 0 0">未達成でもペナルティはない。睡眠不足・過剰労働・無理な運動を促す仕組みは入れていない。できなかった日は、翌日に一番小さいクエストから再開すればいい。</p></section>';
+  html+='<section class="panel"><h2>ウィークリークエスト <span class="en">WEEKLY</span></h2>'+
+    weeklyQuests().map(function(q){return questRow(q,{requireAchieved:true});}).join("")+
+    '<p class="note" style="margin:10px 0 0">記録が条件に達するとチェックできるようになる。週は月曜始まり。</p></section>';
+  html+='<section class="panel"><h2>マンスリークエスト <span class="en">MONTHLY</span></h2>'+
+    monthlyQuests().map(function(q){return questRow(q,{requireAchieved:true});}).join("")+'</section>';
+  ["main","boss","emergency","hidden"].forEach(function(type){
+    var qs=S.quests.filter(function(q){return q.type===type;});
+    if(!qs.length)return;
+    html+='<section class="panel"><h2>'+QUEST_TYPES[type]+'クエスト <span class="en">'+type.toUpperCase()+'</span></h2>'+
+      qs.map(function(q){return questRow(q);}).join("")+'</section>';
+  });
+  var custom=S.quests.filter(function(q){return q.custom;});
+  if(custom.length){
+    html+='<section class="panel"><h2>カスタムクエスト <span class="en">CUSTOM</span></h2>'+
+      custom.map(function(q){return questRow(q);}).join("")+'</section>';
+  }
+  html+='<section class="panel"><h2>称号・実績 <span class="en">TITLES</span></h2><div class="title-grid">';
+  html+=titles().map(function(t){
+    return '<div class="title-cell '+(t.unlocked?"unlocked":"locked")+'"><div class="tt">'+(t.unlocked?"◆ ":"◇ ")+esc(t.name)+'</div>'+
+      '<div class="tc">'+esc(t.cond)+(t.unlocked?' ／ <span style="color:var(--gold);font-weight:700">解除済み</span>':"")+'</div></div>';
+  }).join("");
+  html+='</div></section>';
+  html+='<button class="btn primary block" onclick="openQuestForm()">＋ クエストを追加</button>';
+  return html;
+}
+function openQuestForm(){
+  var opts=Object.keys(QUEST_TYPES).map(function(k){
+    return '<option value="'+k+'">'+QUEST_TYPES[k]+'クエスト</option>';}).join("");
+  openModal('<h3>クエストを追加</h3><p class="sub">自分だけのミッションを設定できる。</p>'+
+  '<div class="field"><label for="q-type">種類</label><select id="q-type">'+opts+'</select></div>'+
+  '<div class="field"><label for="q-title">タイトル</label><input id="q-title" placeholder="例：撮影の応募を1件送る"></div>'+
+  '<div class="field"><label for="q-desc">説明（任意）</label><input id="q-desc" placeholder="達成条件やメモ"></div>'+
+  '<div class="field"><label for="q-reward">報酬EXP</label><input id="q-reward" type="number" inputmode="numeric" value="100" min="0"></div>'+
+  '<div class="btn-row"><button class="btn ghost" onclick="closeModal()">キャンセル</button>'+
+  '<button class="btn primary" onclick="submitQuest()">追加する</button></div>');
+}
+function submitQuest(){
+  var title=document.getElementById("q-title").value.trim();
+  if(!title){toast("タイトルを入力してほしい");return;}
+  S.quests.push({id:uid(),type:document.getElementById("q-type").value,title:title,
+    desc:document.getElementById("q-desc").value.trim(),
+    reward:Math.max(0,+document.getElementById("q-reward").value||0),custom:true});
+  save();closeModal();render();toast("クエストを受注した："+title);
+}
+
+/* ============ 記録画面 ============ */
+function viewRecord(){
+  var html='<header class="sys-head"><span class="sys-tag">LOG</span><h1>記録</h1><p>行動の履歴。編集するとEXPも自動で再計算される。</p></header>';
+  html+='<section class="panel"><h2>新しい記録 <span class="en">NEW</span></h2><div class="quick">';
+  Object.keys(RECORD_TYPES).forEach(function(k){
+    html+='<button onclick="openRecordForm(\''+k+'\')">'+RECORD_TYPES[k].label+'<small>＋ 記録する</small></button>';
+  });
+  html+='</div></section>';
+  var sorted=S.records.slice().sort(function(a,b){
+    if(a.date!==b.date)return b.date<a.date?-1:1;
+    return (b.createdAt||0)-(a.createdAt||0);});
+  html+='<section class="panel"><h2>履歴 <span class="en">HISTORY '+sorted.length+'件</span></h2>';
+  if(!sorted.length)html+='<p class="empty">まだ記録がない。勤務・筋トレ・貯金など、今日やったことを1件記録してみよう。</p>';
+  var lastDate="";
+  sorted.slice(0,120).forEach(function(r){
+    if(r.date!==lastDate){lastDate=r.date;
+      html+='<div style="margin:14px 0 2px;color:var(--cyan);font-weight:800;font-size:13px;letter-spacing:.1em">'+jpDate(r.date)+'</div>';}
+    html+=recordRow(r);
+  });
+  if(sorted.length>120)html+='<p class="note">直近120件を表示中（全'+sorted.length+'件）。</p>';
+  html+='</section>';
+  return html;
+}
+function openRecordForm(type,id){
+  var r=id?S.records.filter(function(x){return x.id===id;})[0]:null;
+  var t=r?r.type:type;
+  var typeOpts=Object.keys(RECORD_TYPES).map(function(k){
+    return '<option value="'+k+'"'+(k===t?" selected":"")+'>'+RECORD_TYPES[k].label+'</option>';}).join("");
+  var date=r?r.date:todayStr(),amount=r?r.amount:"",note=r?(r.note||""):"";
+  var defaults={mamita:5,oriental:"",workout:1,business:1,language:30,sns:1,saving:10000,sleep:7,weekly:1};
+  if(amount===""&&defaults[t]!=="")amount=defaults[t];
+  openModal('<h3>'+(r?"記録を編集":"行動を記録")+'</h3><p class="sub">保存するとEXPと能力値が自動で再計算される。</p>'+
+  '<div class="field"><label for="r-type">種類</label><select id="r-type" onchange="recordTypeChanged()">'+typeOpts+'</select></div>'+
+  '<div class="field"><label for="r-date">日付</label><input id="r-date" type="date" value="'+date+'"></div>'+
+  '<div id="r-amount-wrap"></div>'+
+  '<div class="field"><label for="r-note">メモ（任意）</label><input id="r-note" value="'+esc(note)+'" placeholder="例：胸・肩の日"></div>'+
+  '<div class="btn-row"><button class="btn ghost" onclick="closeModal()">キャンセル</button>'+
+  (r?'<button class="btn danger" onclick="deleteRecord(\''+r.id+'\')">削除</button>':"")+
+  '<button class="btn primary" onclick="submitRecord('+(r?"'"+r.id+"'":"null")+')">保存する</button></div>');
+  window._editRecord=r||null;
+  recordTypeChanged(amount);
+}
+function recordTypeChanged(preset){
+  var t=document.getElementById("r-type").value;
+  var r=window._editRecord;
+  var wrap=document.getElementById("r-amount-wrap");
+  var e=S.settings.exp;
+  if(t==="oriental"){
+    var bh=r&&r.type==="oriental"?(r.baseHours||0):2;
+    var ph=r&&r.type==="oriental"?(r.peakHours||0):2;
+    wrap.innerHTML='<div class="field-row">'+
+      '<div class="field"><label for="r-base">基本時間（'+fmtYen(S.settings.wages.orientalBase)+'/h）</label>'+
+      '<input id="r-base" type="number" inputmode="decimal" step="0.25" min="0" value="'+bh+'"></div>'+
+      '<div class="field"><label for="r-peak">ピーク時間（'+fmtYen(S.settings.wages.orientalPeak)+'/h）</label>'+
+      '<input id="r-peak" type="number" inputmode="decimal" step="0.25" min="0" value="'+ph+'"></div></div>'+
+      '<p class="note">1時間あたり +'+e.oriental+' EXP。給与見込みも自動計算される。</p>';
+    return;
+  }
+  var labels={mamita:"勤務時間（時間）",workout:"回数",business:"時間",language:"学習時間（分）",
+    sns:"投稿回数",saving:"入金額（円）",sleep:"睡眠時間（時間）",weekly:"達成回数"};
+  var hints={mamita:"1時間 +"+e.mamita+" EXP ／ 時給 "+fmtYen(S.settings.wages.mamita),
+    workout:"1回 +"+e.workout+" EXP",business:"1時間 +"+e.business+" EXP",
+    language:"30分 +"+e.language+" EXP",sns:"1回 +"+e.sns+" EXP",
+    saving:"1,000円 +"+e.saving+" EXP",sleep:"7時間以上で +"+e.sleep+" EXP",
+    weekly:"1回 +"+e.weekly+" EXP"};
+  var val=(preset!==undefined&&preset!=="")?preset:
+    (r&&r.type===t?r.amount:{mamita:5,workout:1,business:1,language:30,sns:1,saving:10000,sleep:7,weekly:1}[t]);
+  wrap.innerHTML='<div class="field"><label for="r-amount">'+labels[t]+'</label>'+
+    '<input id="r-amount" type="number" inputmode="decimal" step="any" min="0" value="'+val+'"></div>'+
+    '<p class="note">'+hints[t]+'</p>';
+}
+function submitRecord(id){
+  var t=document.getElementById("r-type").value;
+  var date=document.getElementById("r-date").value||todayStr();
+  var note=document.getElementById("r-note").value.trim();
+  var amount=0,baseHours=0,peakHours=0;
+  if(t==="oriental"){
+    baseHours=+document.getElementById("r-base").value||0;
+    peakHours=+document.getElementById("r-peak").value||0;
+    amount=baseHours+peakHours;
+    if(amount<=0){toast("勤務時間を入力してほしい");return;}
+  }else{
+    amount=+document.getElementById("r-amount").value||0;
+    if(amount<=0){toast("数値を入力してほしい");return;}
+  }
+  /* 重複防止：睡眠・筋トレは1日1件、完全一致の重複も防ぐ */
+  var dup=S.records.some(function(r){
+    if(id&&r.id===id)return false;
+    if(r.date!==date||r.type!==t)return false;
+    if(t==="sleep"||t==="workout")return true;
+    return (+r.amount||0)===amount&&(r.note||"")===note&&
+      (+r.baseHours||0)===baseHours&&(+r.peakHours||0)===peakHours;
+  });
+  if(dup){
+    toast(t==="sleep"||t==="workout"?"その日の記録は既にある。履歴から編集してほしい":"同じ記録が既に登録されている");
+    return;
+  }
+  var before=levelInfo();
+  if(id){
+    var r=S.records.filter(function(x){return x.id===id;})[0];
+    if(r){r.type=t;r.date=date;r.amount=amount;r.baseHours=baseHours;r.peakHours=peakHours;r.note=note;}
+    save();closeModal();render();toast("記録を更新した（EXP再計算済み）");
+  }else{
+    var nr={id:uid(),type:t,date:date,amount:amount,baseHours:baseHours,peakHours:peakHours,note:note,createdAt:Date.now()};
+    S.records.push(nr);save();closeModal();render();
+    toast(RECORD_TYPES[t].label+"を記録した（+"+fmtNum(recordExp(nr))+" EXP）");
+  }
+  checkLevelUp(before);
+}
+function deleteRecord(id){
+  S.records=S.records.filter(function(r){return r.id!==id;});
+  save();closeModal();render();toast("記録を削除した（EXP再計算済み）");
+}
+
+/* ============ 資産画面 ============ */
+function monthlyChart(){
+  var months=[],now=new Date();
+  for(var i=5;i>=0;i--){var d=new Date(now.getFullYear(),now.getMonth()-i,1);
+    months.push(d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0"));}
+  var cum=+S.player.initialSavings||0;
+  var before={};
+  S.records.forEach(function(r){if(r.type==="saving"&&monthKey(r.date)<months[0])cum+=+r.amount||0;});
+  S.finance.forEach(function(f){if(f.kind==="withdraw"&&monthKey(f.date)<months[0])cum-=+f.amount||0;});
+  var data=months.map(function(mk){
+    var ms=monthSummary(mk);cum+=ms.saving-ms.withdraw;
+    return {mk:mk,savings:cum,income:ms.expectedPay+ms.businessIncome,deposit:ms.saving};
+  });
+  var max=Math.max(1,Math.max.apply(null,data.map(function(d){return Math.max(d.savings,d.income);})));
+  var W=640,H=220,pad=34,bw=34,gap=(W-pad*2)/data.length;
+  var svg='<svg class="chart" viewBox="0 0 '+W+' '+H+'" role="img" aria-label="月別資産推移グラフ">';
+  for(var g=0;g<=3;g++){var y=18+(H-58)*g/3;
+    svg+='<line x1="'+pad+'" y1="'+y+'" x2="'+(W-pad)+'" y2="'+y+'" stroke="rgba(56,189,248,.16)"/>';}
+  data.forEach(function(d,i){
+    var x=pad+gap*i+gap/2;
+    var h1=Math.max(2,(H-58)*Math.max(0,d.savings)/max);
+    var h2=Math.max(2,(H-58)*Math.max(0,d.income)/max);
+    svg+='<rect x="'+(x-bw-3)+'" y="'+(H-40-h1)+'" width="'+bw+'" height="'+h1+'" rx="4" fill="#fbbf24" opacity=".9"/>';
+    svg+='<rect x="'+(x+3)+'" y="'+(H-40-h2)+'" width="'+bw+'" height="'+h2+'" rx="4" fill="#38bdf8" opacity=".9"/>';
+    svg+='<text x="'+x+'" y="'+(H-18)+'" text-anchor="middle" font-size="13" fill="#8fb3cc">'+(+d.mk.slice(5))+'月</text>';
+    svg+='<text x="'+(x-bw/2-3)+'" y="'+(H-48-h1)+'" text-anchor="middle" font-size="11" fill="#fde68a">'+fmtNum(d.savings/10000)+'万</text>';
+  });
+  svg+='</svg>';
+  return svg+'<div class="legend"><span><i style="background:#fbbf24"></i>貯金残高</span>'+
+    '<span><i style="background:#38bdf8"></i>収入見込み（給与＋事業）</span></div>';
+}
+function viewAsset(){
+  var sav=savingsTotal(),goal=+S.player.goalSavings||500000;
+  var mk=monthKey(todayStr()),ms=monthSummary(mk),debt=debtTotal();
+  var html='<header class="sys-head"><span class="sys-tag">ASSETS</span><h1>資産管理</h1><p>お金の流れを見える化し、自由への距離を測る。</p></header>';
+  html+='<section class="panel"><h2>引っ越し資金 <span class="en">SAVINGS</span></h2>';
+  html+='<div style="text-align:center;padding:6px 0 12px"><div class="mono" style="font-size:38px;font-weight:900;color:#fde68a;text-shadow:0 0 24px rgba(251,191,36,.55)">'+fmtYen(sav)+'</div>'+
+    '<div class="note">目標 '+fmtYen(goal)+' まで あと '+fmtYen(Math.max(0,goal-sav))+' ／ 達成予定 '+projectedDate()+'</div></div>';
+  html+=bar(sav/goal*100,"gold");
+  html+='<div class="kpis" style="margin-top:15px">'+
+    '<div class="kpi"><div class="k">今月の貯金</div><div class="v mono">'+fmtYen(ms.saving)+'</div><div class="s">目標 '+fmtYen(S.player.monthlyGoal)+'<br>最低 '+fmtYen(S.player.monthlyMin)+' ／ 理想 '+fmtYen(S.player.monthlyIdeal)+'</div></div>'+
+    '<div class="kpi"><div class="k">今月の取り崩し</div><div class="v mono">'+fmtYen(ms.withdraw)+'</div><div class="s">純増 '+fmtYen(ms.saving-ms.withdraw)+'</div></div>'+
+    '<div class="kpi"><div class="k">滞納・返済残高</div><div class="v mono">'+fmtYen(debt)+'</div><div class="s">今月の返済 '+fmtYen(ms.repay)+'</div></div>'+
+    '<div class="kpi"><div class="k">生活防衛資金</div><div class="v mono">'+(sav/(+S.player.livingCost||120000)).toFixed(1)+'か月分</div><div class="s">月間生活費 '+fmtYen(S.player.livingCost)+' 換算（SS条件：6か月分）</div></div></div>';
+  html+='<div class="btn-row" style="margin-top:14px">'+
+    '<button class="btn primary" onclick="openRecordForm(\'saving\')">貯金を入金</button>'+
+    '<button class="btn" onclick="openFinanceForm()">収入・支出を記録</button></div></section>';
+  /* 給与 */
+  html+='<section class="panel"><h2>今月の給与 <span class="en">SALARY</span></h2>';
+  html+='<table><tr><th>勤務先</th><th class="num">時間</th><th class="num">見込み（額面）</th></tr>'+
+    '<tr><td>MAMITA（時給 '+fmtYen(S.settings.wages.mamita)+'）</td><td class="num mono">'+ms.mamitaH+'h</td><td class="num mono">'+fmtYen(ms.mamitaPay)+'</td></tr>'+
+    '<tr><td>オリエンタルラウンジ（基本 '+ms.orientalBaseH+'h／ピーク '+ms.orientalPeakH+'h）</td><td class="num mono">'+ms.orientalH+'h</td><td class="num mono">'+fmtYen(ms.orientalPay)+'</td></tr>'+
+    '<tr><td><b>見込み合計</b></td><td class="num mono"><b>'+(ms.mamitaH+ms.orientalH)+'h</b></td><td class="num mono"><b>'+fmtYen(ms.expectedPay)+'</b></td></tr></table>';
+  html+='<div class="kpis" style="margin-top:13px;grid-template-columns:1fr 1fr">'+
+    '<div class="kpi"><div class="k">実際の入金（手取り）</div><div class="v mono">'+fmtYen(ms.actualIncome)+'</div><div class="s">額面 '+fmtYen(ms.actualGross)+'</div></div>'+
+    '<div class="kpi"><div class="k">個人事業収入</div><div class="v mono">'+fmtYen(ms.businessIncome)+'</div><div class="s">事業時間 '+ms.businessH+'h</div></div>'+
+    '<div class="kpi"><div class="k">固定費</div><div class="v mono">'+fmtYen(ms.fixed)+'</div><div class="s">家賃 '+fmtYen(S.player.rent)+' など</div></div>'+
+    '<div class="kpi"><div class="k">変動費</div><div class="v mono">'+fmtYen(ms.variable)+'</div><div class="s">支出合計 '+fmtYen(ms.fixed+ms.variable)+'</div></div></div>';
+  html+='<p class="note" style="margin:11px 0 0">見込みは勤務記録からの自動計算。実際の入金は「収入・支出を記録」から額面・手取りを分けて登録できる。</p></section>';
+  /* ランク */
+  var rank=currentRank(),rk=S.settings.ranks;
+  var rankDefs=[
+    ["E","活動開始"],["D","貯金 "+fmtYen(rk.D)],["C","貯金 "+fmtYen(rk.C)],
+    ["B","貯金 "+fmtYen(rk.B)+"・一人暮らし開始"],
+    ["A","個人事業月収 "+fmtYen(rk.A)+" を3か月継続"],
+    ["S","個人事業月収 "+fmtYen(rk.S)+" を3か月継続"],
+    ["SS","経済的自立・生活防衛資金6か月分"],["SSS","任意の最終目標達成"]];
+  html+='<section class="panel"><h2>ランク <span class="en">RANK — 現在 '+rank+'</span></h2><div class="rank-road">';
+  html+=rankDefs.map(function(d){
+    var reached=RANK_ORDER.indexOf(rank)>=RANK_ORDER.indexOf(d[0]);
+    return '<div class="rank-cell '+(rank===d[0]?"now":"")+'" style="'+(reached?"":"opacity:.55")+'">'+
+      '<div class="rr">'+d[0]+'</div><div class="rc">'+esc(d[1])+(rank===d[0]?'<br><b style="color:var(--cyan-bright)">現在のランク</b>':"")+'</div></div>';
+  }).join("");
+  html+='</div><p class="note" style="margin:11px 0 0">ランク条件の金額は設定画面で変更できる。</p></section>';
+  /* グラフ */
+  html+='<section class="panel"><h2>月別資産推移 <span class="en">CHART</span></h2>'+monthlyChart()+'</section>';
+  /* 財務履歴 */
+  var fin=S.finance.slice().sort(function(a,b){return b.date<a.date?-1:1;});
+  html+='<section class="panel"><h2>収入・支出の履歴 <span class="en">LEDGER '+fin.length+'件</span></h2>';
+  if(!fin.length)html+='<p class="empty">まだ記録がない。給与の入金・固定費・変動費・返済などを記録すると、ここに台帳が育っていく。</p>';
+  html+=fin.slice(0,60).map(function(f){
+    var sign=(f.kind==="income"||f.kind==="business_income")?"+":"−";
+    var extra=f.kind==="income"&&f.gross?' ／ 額面 '+fmtYen(f.gross):"";
+    return '<div class="row-item"><div class="grow"><div class="t">'+FIN_KINDS[f.kind].label+
+      (f.category?"："+esc(f.category):"")+'</div><div class="d">'+jpDate(f.date)+extra+
+      (f.note?" ／ "+esc(f.note):"")+'</div></div>'+
+      '<span class="mono" style="font-weight:800;color:'+(sign==="+"?"var(--green)":"#fecdd3")+'">'+sign+fmtYen(f.amount)+'</span>'+
+      '<button class="btn ghost small" onclick="openFinanceForm(\''+f.id+'\')">編集</button></div>';
+  }).join("");
+  html+='</section>';
+  return html;
+}
+function openFinanceForm(id){
+  var f=id?S.finance.filter(function(x){return x.id===id;})[0]:null;
+  var kindOpts=Object.keys(FIN_KINDS).map(function(k){
+    return '<option value="'+k+'"'+(f&&f.kind===k?" selected":"")+'>'+FIN_KINDS[k].label+'</option>';}).join("");
+  openModal('<h3>'+(f?"記録を編集":"収入・支出を記録")+'</h3><p class="sub">給与は額面と手取り（実際の入金額）を分けて記録できる。</p>'+
+  '<div class="field"><label for="f-kind">種類</label><select id="f-kind" onchange="financeKindChanged()">'+kindOpts+'</select></div>'+
+  '<div class="field"><label for="f-date">日付</label><input id="f-date" type="date" value="'+(f?f.date:todayStr())+'"></div>'+
+  '<div class="field"><label for="f-amount" id="f-amount-label">金額（円）</label><input id="f-amount" type="number" inputmode="numeric" min="0" value="'+(f?f.amount:"")+'" placeholder="例：85000"></div>'+
+  '<div class="field" id="f-gross-wrap"><label for="f-gross">額面（円・任意）</label><input id="f-gross" type="number" inputmode="numeric" min="0" value="'+(f&&f.gross?f.gross:"")+'" placeholder="例：92000"></div>'+
+  '<div class="field"><label for="f-category">カテゴリ（任意）</label><input id="f-category" value="'+esc(f?f.category||"":"")+'" placeholder="例：MAMITA給与／家賃／食費"></div>'+
+  '<div class="field"><label for="f-note">メモ（任意）</label><input id="f-note" value="'+esc(f?f.note||"":"")+'"></div>'+
+  '<div class="btn-row"><button class="btn ghost" onclick="closeModal()">キャンセル</button>'+
+  (f?'<button class="btn danger" onclick="deleteFinance(\''+f.id+'\')">削除</button>':"")+
+  '<button class="btn primary" onclick="submitFinance('+(f?"'"+f.id+"'":"null")+')">保存する</button></div>');
+  financeKindChanged();
+}
+function financeKindChanged(){
+  var k=document.getElementById("f-kind").value;
+  document.getElementById("f-gross-wrap").style.display=(k==="income")?"block":"none";
+  document.getElementById("f-amount-label").textContent=
+    k==="income"?"手取り・実際の入金額（円）":"金額（円）";
+}
+function submitFinance(id){
+  var kind=document.getElementById("f-kind").value;
+  var amount=+document.getElementById("f-amount").value||0;
+  if(amount<=0){toast("金額を入力してほしい");return;}
+  var data={kind:kind,date:document.getElementById("f-date").value||todayStr(),amount:amount,
+    gross:+document.getElementById("f-gross").value||0,
+    category:document.getElementById("f-category").value.trim(),
+    note:document.getElementById("f-note").value.trim()};
+  var before=levelInfo();
+  if(id){var f=S.finance.filter(function(x){return x.id===id;})[0];
+    if(f)Object.assign(f,data);toast("記録を更新した");}
+  else{data.id=uid();S.finance.push(data);toast(FIN_KINDS[kind].label+"を記録した");}
+  save();closeModal();render();checkLevelUp(before);
+}
+function deleteFinance(id){
+  S.finance=S.finance.filter(function(f){return f.id!==id;});
+  save();closeModal();render();toast("記録を削除した");
+}
+
+/* ============ 目標フォーム ============ */
+function openGoalForm(id){
+  var g=id?S.goals.filter(function(x){return x.id===id;})[0]:null;
+  openModal('<h3>'+(g?"目標を編集":"目標を追加")+'</h3><p class="sub">進捗・期限・必要な行動・報酬・称号を設定できる。</p>'+
+  '<div class="field"><label for="g-title">目標</label><input id="g-title" value="'+esc(g?g.title:"")+'" placeholder="例：一人暮らし"></div>'+
+  '<div class="field"><label for="g-progress">進捗率（%）：<span id="g-progress-val" class="mono">'+(g?g.progress:0)+'</span>%</label>'+
+  '<input id="g-progress" type="range" min="0" max="100" step="1" value="'+(g?g.progress:0)+'" '+
+  'oninput="document.getElementById(\'g-progress-val\').textContent=this.value" style="padding:0;min-height:36px"></div>'+
+  '<div class="field"><label for="g-deadline">期限（任意）</label><input id="g-deadline" type="date" value="'+(g?g.deadline||"":"")+'"></div>'+
+  '<div class="field"><label for="g-action">必要な行動</label><input id="g-action" value="'+esc(g?g.action||"":"")+'" placeholder="例：毎月7万円貯金"></div>'+
+  '<div class="field-row"><div class="field"><label for="g-reward">報酬</label><input id="g-reward" value="'+esc(g?g.reward||"":"")+'"></div>'+
+  '<div class="field"><label for="g-title-reward">称号</label><input id="g-title-reward" value="'+esc(g?g.titleReward||"":"")+'"></div></div>'+
+  '<div class="btn-row"><button class="btn ghost" onclick="closeModal()">キャンセル</button>'+
+  (g?'<button class="btn danger" onclick="deleteGoal(\''+g.id+'\')">削除</button>':"")+
+  '<button class="btn primary" onclick="submitGoal('+(g?"'"+g.id+"'":"null")+')">保存する</button></div>');
+}
+function submitGoal(id){
+  var title=document.getElementById("g-title").value.trim();
+  if(!title){toast("目標を入力してほしい");return;}
+  var data={title:title,progress:+document.getElementById("g-progress").value||0,
+    deadline:document.getElementById("g-deadline").value,
+    action:document.getElementById("g-action").value.trim(),
+    reward:document.getElementById("g-reward").value.trim(),
+    titleReward:document.getElementById("g-title-reward").value.trim()};
+  if(id){var g=S.goals.filter(function(x){return x.id===id;})[0];if(g)Object.assign(g,data);}
+  else{data.id=uid();S.goals.push(data);}
+  save();closeModal();render();toast("目標を保存した");
+}
+function deleteGoal(id){
+  S.goals=S.goals.filter(function(g){return g.id!==id;});
+  save();closeModal();render();toast("目標を削除した");
+}
+
+/* ============ 分析画面 ============ */
+function viewAnalysis(){
+  var mk=monthKey(todayStr()),ms=monthSummary(mk);
+  var ws=weekStart(todayStr()),we=addDays(ws,6);
+  var wk={exp:0,workout:0,biz:0,lang:0,sns:0,saving:0,workH:0,sleepSum:0,sleepN:0};
+  S.records.forEach(function(r){
+    if(r.date<ws||r.date>we)return;
+    wk.exp+=recordExp(r);var a=+r.amount||0;
+    if(r.type==="workout")wk.workout+=a;
+    if(r.type==="business")wk.biz+=a;
+    if(r.type==="language")wk.lang+=a;
+    if(r.type==="sns")wk.sns+=a;
+    if(r.type==="saving")wk.saving+=a;
+    if(r.type==="mamita")wk.workH+=a;
+    if(r.type==="oriental")wk.workH+=(+r.baseHours||0)+(+r.peakHours||0);
+    if(r.type==="sleep"){wk.sleepSum+=a;wk.sleepN++;}
+  });
+  var dq=dailyQuests(todayStr()),dqDone=dq.filter(isDone).length;
+  var compTotal=Object.keys(S.completions).length;
+  var st=stats();
+  var html='<header class="sys-head"><span class="sys-tag">ANALYSIS</span><h1>分析</h1><p>積み上げを数字で振り返る。</p></header>';
+  html+='<section class="panel"><h2>週間レポート <span class="en">WEEKLY '+jpDate(ws)+'〜'+jpDate(we)+'</span></h2><div class="kpis">'+
+    '<div class="kpi"><div class="k">獲得EXP</div><div class="v mono">'+fmtNum(wk.exp)+'</div><div class="s">行動記録分</div></div>'+
+    '<div class="kpi"><div class="k">勤務時間</div><div class="v mono">'+wk.workH+'h</div><div class="s">両勤務先合計</div></div>'+
+    '<div class="kpi"><div class="k">筋トレ</div><div class="v mono">'+wk.workout+'回</div><div class="s">個人事業 '+wk.biz+'h</div></div>'+
+    '<div class="kpi"><div class="k">貯金</div><div class="v mono">'+fmtYen(wk.saving)+'</div><div class="s">語学 '+wk.lang+'分 ／ SNS '+wk.sns+'回</div></div></div></section>';
+  html+='<section class="panel"><h2>月間レポート <span class="en">MONTHLY</span></h2><div class="kpis">'+
+    '<div class="kpi"><div class="k">獲得EXP</div><div class="v mono">'+fmtNum(ms.exp)+'</div><div class="s">行動記録分</div></div>'+
+    '<div class="kpi"><div class="k">勤務時間</div><div class="v mono">'+(ms.mamitaH+ms.orientalH)+'h</div><div class="s">MAMITA '+ms.mamitaH+'h ／ OR '+ms.orientalH+'h</div></div>'+
+    '<div class="kpi"><div class="k">収入見込み</div><div class="v mono">'+fmtYen(ms.expectedPay+ms.businessIncome)+'</div><div class="s">給与 '+fmtYen(ms.expectedPay)+' ／ 事業 '+fmtYen(ms.businessIncome)+'</div></div>'+
+    '<div class="kpi"><div class="k">貯金</div><div class="v mono">'+fmtYen(ms.saving)+'</div><div class="s">目標 '+fmtYen(S.player.monthlyGoal)+' の '+Math.min(999,Math.round(ms.saving/(+S.player.monthlyGoal||1)*100))+'%</div></div></div>';
+  html+='<table style="margin-top:13px"><tr><th>項目</th><th class="num">今月</th></tr>'+
+    '<tr><td>筋トレ</td><td class="num mono">'+ms.workout+'回</td></tr>'+
+    '<tr><td>個人事業</td><td class="num mono">'+ms.businessH+'時間</td></tr>'+
+    '<tr><td>語学学習</td><td class="num mono">'+ms.languageMin+'分</td></tr>'+
+    '<tr><td>SNS投稿</td><td class="num mono">'+ms.sns+'回</td></tr>'+
+    '<tr><td>平均睡眠</td><td class="num mono">'+(ms.sleepN?(ms.sleepSum/ms.sleepN).toFixed(1)+"時間（"+ms.sleepN+"日分）":"未記録")+'</td></tr>'+
+    '<tr><td>支出（固定＋変動）</td><td class="num mono">'+fmtYen(ms.fixed+ms.variable)+'</td></tr></table></section>';
+  html+='<section class="panel"><h2>クエスト・継続 <span class="en">QUESTS</span></h2><div class="kpis">'+
+    '<div class="kpi"><div class="k">今日のデイリー達成率</div><div class="v mono">'+Math.round(dqDone/dq.length*100)+'%</div><div class="s">'+dqDone+' / '+dq.length+' 完了</div></div>'+
+    '<div class="kpi"><div class="k">クエスト完了（累計）</div><div class="v mono">'+compTotal+'件</div><div class="s">獲得 '+fmtNum(questExpTotal())+' EXP</div></div>'+
+    '<div class="kpi"><div class="k">連続記録</div><div class="v mono">'+streak()+'日</div><div class="s">記録した日 累計 '+recordDays()+'日</div></div>'+
+    '<div class="kpi"><div class="k">睡眠・休養</div><div class="v mono">'+(wk.sleepN?(wk.sleepSum/wk.sleepN).toFixed(1)+"h":"—")+'</div><div class="s">今週の平均睡眠'+(wk.sleepN?"（"+wk.sleepN+"日分）":"（未記録）")+'</div></div></div></section>';
+  html+='<section class="panel"><h2>能力値の成長 <span class="en">STATS</span></h2>';
+  ["STR","INT","FIN","CHA","DIS","VIT"].forEach(function(k){
+    html+='<div class="row-item"><div class="grow"><div class="t mono">'+k+' <span style="color:var(--cyan-bright)">'+st[k].value+'</span></div>'+
+      '<div style="margin-top:6px">'+bar(Math.min(100,st[k].gain*10))+'</div></div>'+
+      '<span class="exp-chip">成長 +'+st[k].gain.toFixed(1)+'</span></div>';
+  });
+  html+='<p class="note" style="margin:10px 0 0">バーは初期値10からの成長分（+10で満タン表示）。</p></section>';
+  html+='<section class="panel"><h2>収入・貯金推移 <span class="en">TREND</span></h2>'+monthlyChart()+'</section>';
+  html+='<section class="panel"><h2>目標達成予測 <span class="en">FORECAST</span></h2>'+
+    '<p class="note" style="margin:0">引っ越し資金 '+fmtYen(S.player.goalSavings)+' の達成予定：<b style="color:var(--cyan-bright)">'+projectedDate()+'</b>'+
+    '（毎月 '+fmtYen(S.player.monthlyGoal)+' 貯金した場合）。現在の貯金は '+fmtYen(savingsTotal())+'、'+currentRank()+'ランク。'+
+    'ペースを上げたい月は理想目標 '+fmtYen(S.player.monthlyIdeal)+' を狙い、厳しい月は最低 '+fmtYen(S.player.monthlyMin)+' を守るのが継続のコツ。</p></section>';
+  return html;
+}
+
+/* ============ 設定画面 ============ */
+function numField(id,label,val,step){
+  return '<div class="field"><label for="'+id+'">'+label+'</label>'+
+    '<input id="'+id+'" type="number" inputmode="decimal" step="'+(step||"any")+'" value="'+val+'"></div>';
+}
+function viewSettings(){
+  var p=S.player,e=S.settings.exp,w=S.settings.wages,rk=S.settings.ranks;
+  var html='<header class="sys-head"><span class="sys-tag">SETTINGS</span><h1>設定</h1><p>プレイヤー情報・EXP・時給・ランク条件を調整する。</p></header>';
+  html+='<section class="panel"><h2>ホーム画面に追加 <span class="en">INSTALL</span></h2>'+
+    (isStandalone()?'<div class="good">ホーム画面アプリとして起動中。</div>':
+    '<p class="note" style="margin:0 0 12px">Safariで開いて共有ボタン →「ホーム画面に追加」で、アイコンから全画面で開けるようになる。</p>')+
+    '<button class="btn primary block" onclick="openInstallGuide()">追加の手順を見る</button></section>';
+  html+='<section class="panel"><h2>プレイヤー・目標 <span class="en">PLAYER</span></h2>';
+  html+='<div class="field-row"><div class="field"><label for="s-name">名前</label><input id="s-name" value="'+esc(p.name)+'"></div>'+
+    numField("s-age","年齢",p.age)+'</div>';
+  html+='<div class="field-row">'+numField("s-initial","初期貯金額（円）",p.initialSavings)+
+    numField("s-rent","家賃（円/月）",p.rent)+'</div>';
+  html+='<div class="field-row">'+numField("s-goal","一人暮らし資金目標（円）",p.goalSavings)+
+    '<div class="field"><label for="s-move">引っ越し目標</label><input id="s-move" value="'+esc(p.moveGoal)+'"></div></div>';
+  html+='<div class="field-row">'+numField("s-monthly","毎月の貯金目標（円）",p.monthlyGoal)+
+    numField("s-monthly-min","最低貯金目標（円）",p.monthlyMin)+'</div>';
+  html+='<div class="field-row">'+numField("s-monthly-ideal","理想貯金目標（円）",p.monthlyIdeal)+
+    numField("s-living","月間生活費（円・SS判定用）",p.livingCost)+'</div>';
+  html+='<label style="display:flex;gap:10px;align-items:center;font-size:13.5px;color:var(--text);padding:8px 0;min-height:44px">'+
+    '<input type="checkbox" id="s-final" '+(p.finalGoalDone?"checked":"")+' style="width:22px;height:22px;min-height:22px;flex:none">'+
+    '最終目標を達成した（SSSランク）</label>';
+  html+='</section>';
+  html+='<section class="panel"><h2>経験値レート <span class="en">EXP</span></h2><div class="field-row">'+
+    numField("e-mamita","MAMITA勤務 1時間",e.mamita)+numField("e-oriental","オリエンタル勤務 1時間",e.oriental)+
+    numField("e-workout","筋トレ 1回",e.workout)+numField("e-business","個人事業 1時間",e.business)+
+    numField("e-language","語学学習 30分",e.language)+numField("e-sns","SNS投稿 1回",e.sns)+
+    numField("e-saving","貯金 1,000円",e.saving)+numField("e-sleep","睡眠7時間以上",e.sleep)+
+    numField("e-weekly","週間目標達成",e.weekly)+'</div></section>';
+  html+='<section class="panel"><h2>時給 <span class="en">WAGES</span></h2><div class="field-row">'+
+    numField("w-mamita","MAMITA 時給（円）",w.mamita)+numField("w-base","オリエンタル 基本時給（円）",w.orientalBase)+
+    numField("w-peak","オリエンタル ピーク時給（円）",w.orientalPeak)+'</div></section>';
+  html+='<section class="panel"><h2>ランク条件 <span class="en">RANK</span></h2><div class="field-row">'+
+    numField("rk-d","Dランク：貯金（円）",rk.D)+numField("rk-c","Cランク：貯金（円）",rk.C)+
+    numField("rk-b","Bランク：貯金（円）",rk.B)+numField("rk-a","Aランク：事業月収（円×3か月）",rk.A)+
+    numField("rk-s","Sランク：事業月収（円×3か月）",rk.S)+'</div>'+
+    '<button class="btn primary block" onclick="saveSettings()">設定を保存する</button></section>';
+  html+='<section class="panel"><h2>バックアップ <span class="en">BACKUP</span></h2>'+
+    '<p class="note" style="margin:0 0 12px">データはこの端末のブラウザ内にだけ保存され、外部へ送信されない。機種変更やブラウザのデータ消去に備えて、定期的にJSONバックアップを保存しておこう。</p>'+
+    '<div class="btn-row"><button class="btn primary" onclick="exportJSON()">JSONをダウンロード</button>'+
+    '<button class="btn" onclick="document.getElementById(\'import-file\').click()">JSONを復元</button></div>'+
+    '<input type="file" id="import-file" class="hidden-input" accept=".json,application/json" onchange="importJSON(this)">'+
+    '<div class="field" style="margin-top:14px"><label for="import-text">またはJSONを貼り付けて復元</label>'+
+    '<textarea id="import-text" rows="3" placeholder="バックアップJSONを貼り付け"></textarea></div>'+
+    '<button class="btn block" onclick="importJSONText()">貼り付けたJSONを復元</button></section>';
+  html+='<section class="panel"><h2>データ管理 <span class="en">DATA</span></h2>'+
+    '<p class="note" style="margin:0 0 12px">記録 '+S.records.length+'件 ／ 収入・支出 '+S.finance.length+'件 ／ クエスト完了 '+Object.keys(S.completions).length+'件</p>'+
+    '<button class="btn danger block" onclick="confirmReset()">全データをリセットする</button></section>';
+  html+='<footer>SYSTEM: ASCENSION — Phase 1 MVP（ホーム／ステータス／クエスト／経験値／資産管理）<br>'+
+    'Phase 2以降：通知・自動クエスト生成の強化・AI分析は拡張予定。</footer>';
+  return html;
+}
+function val(id){var el=document.getElementById(id);return el?el.value:"";}
+function numVal(id,fallback){var v=parseFloat(val(id));return isNaN(v)?fallback:v;}
+function saveSettings(){
+  var before=levelInfo();
+  S.player.name=val("s-name").trim()||"MASAO";
+  S.player.age=numVal("s-age",23);
+  S.player.initialSavings=numVal("s-initial",0);
+  S.player.rent=numVal("s-rent",45000);
+  S.player.goalSavings=numVal("s-goal",500000);
+  S.player.moveGoal=val("s-move").trim();
+  S.player.monthlyGoal=numVal("s-monthly",70000);
+  S.player.monthlyMin=numVal("s-monthly-min",50000);
+  S.player.monthlyIdeal=numVal("s-monthly-ideal",100000);
+  S.player.livingCost=numVal("s-living",120000);
+  S.player.finalGoalDone=document.getElementById("s-final").checked;
+  S.settings.exp={mamita:numVal("e-mamita",10),oriental:numVal("e-oriental",12),
+    workout:numVal("e-workout",40),business:numVal("e-business",50),
+    language:numVal("e-language",20),sns:numVal("e-sns",30),saving:numVal("e-saving",5),
+    sleep:numVal("e-sleep",30),weekly:numVal("e-weekly",200)};
+  S.settings.wages={mamita:numVal("w-mamita",1300),orientalBase:numVal("w-base",1300),
+    orientalPeak:numVal("w-peak",1600)};
+  S.settings.ranks={D:numVal("rk-d",100000),C:numVal("rk-c",300000),B:numVal("rk-b",500000),
+    A:numVal("rk-a",100000),S:numVal("rk-s",300000)};
+  save();render();toast("設定を保存した");checkLevelUp(before);
+}
+function exportJSON(){
+  var blob=new Blob([JSON.stringify(S,null,2)],{type:"application/json"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download="system-ascension-backup-"+todayStr()+".json";
+  document.body.appendChild(a);a.click();a.remove();
+  setTimeout(function(){URL.revokeObjectURL(a.href);},2000);
+  toast("バックアップをダウンロードした");
+}
+function applyImport(text){
+  try{
+    var data=JSON.parse(text);
+    if(!data||!data.player||!data.settings||!Array.isArray(data.records))
+      throw new Error("invalid");
+    S=data;save();render();toast("データを復元した");
+  }catch(e){toast("JSONの形式が正しくないため復元できなかった");}
+}
+function importJSON(input){
+  var file=input.files&&input.files[0];if(!file)return;
+  var reader=new FileReader();
+  reader.onload=function(){applyImport(String(reader.result||""));};
+  reader.readAsText(file);
+}
+function importJSONText(){
+  var text=val("import-text").trim();
+  if(!text){toast("JSONを貼り付けてほしい");return;}
+  applyImport(text);
+}
+function confirmReset(){
+  openModal('<h3>全データをリセット</h3><p class="sub">記録・資産・クエスト・設定がすべて初期状態に戻る。この操作は取り消せない。先にJSONバックアップを取ることをおすすめする。</p>'+
+  '<div class="btn-row"><button class="btn ghost" onclick="closeModal()">キャンセル</button>'+
+  '<button class="btn danger" onclick="doReset()">リセットする</button></div>');
+}
+function doReset(){
+  S=defaultState();save();closeModal();tab="home";render();toast("データをリセットした");
+}
+
+/* ============ 描画 ============ */
+function render(){
+  renderTabs();
+  var app=document.getElementById("app");
+  if(tab==="home")app.innerHTML=viewHome();
+  else if(tab==="quest")app.innerHTML=viewQuest();
+  else if(tab==="record")app.innerHTML=viewRecord();
+  else if(tab==="asset")app.innerHTML=viewAsset();
+  else if(tab==="analysis")app.innerHTML=viewAnalysis();
+  else app.innerHTML=viewSettings();
+}
+render();
+</script>
+</body>
+</html>
